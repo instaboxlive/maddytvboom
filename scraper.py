@@ -21,7 +21,7 @@ BASE_URL = "https://bhoomtv.me"
 CATEGORIES = [
     ("Tamil Entertainment", "https://bhoomtv.me/channel/malayalam/"),
     ("Tamil Local TV", "https://bhoomtv.me/channel/tamil-local-tv/"),
-    ("Tamil News", "https://bhoomtv.me/channel/tamil-news/")
+    ("Tamil News", "https://bhoomtv.me/channel/malayalam-news/")
 ]
 
 USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
@@ -303,7 +303,7 @@ def verify_stream_playable(s):
 def generate_playlists(streams, base_dir):
     streams.sort(key=lambda x: (0 if x.get("is_galaxy") else 1, x["category"], x["name"]))
 
-    m3u_main = os.path.join(base_dir, "bhoomtv-tamil.m3u")
+    m3u_main = os.path.join(base_dir, "bhoomtv-malayalam.m3u")
     lines_main = ["#EXTM3U\n"]
 
     m3u_vlc = os.path.join(base_dir, "bhoomtv-vlc.m3u")
