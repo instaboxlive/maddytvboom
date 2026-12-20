@@ -19,7 +19,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 
 BASE_URL = "https://bhoomtv.me"
 CATEGORIES = [
-    ("Tamil Entertainment", "https://bhoomtv.me/channel/tamil/"),
+    ("Tamil Entertainment", "https://bhoomtv.me/channel/malayalam/"),
     ("Tamil Local TV", "https://bhoomtv.me/channel/tamil-local-tv/"),
     ("Tamil News", "https://bhoomtv.me/channel/tamil-news/")
 ]
